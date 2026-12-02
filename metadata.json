@@ -1,0 +1,6 @@
+{
+  "name": "GeroSAE — Consulta de Enfermagem Geriátrica",
+  "description": "Sistema de apoio clínico ao Processo de Enfermagem em Geriatria com Avaliação Geriátrica Ampla (AGA), escalas validadas e condutas baseadas em evidências.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
